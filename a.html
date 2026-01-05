@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Dog Food - Healthy Meals for Your Pup</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f4f4f4; color: #333; }
+        header { background: #4CAF50; color: white; text-align: center; padding: 2em; }
+        section { max-width: 1200px; margin: 2em auto; padding: 0 1em; }
+        .hero { background: #e8f5e8; padding: 3em; text-align: center; border-radius: 10px; }
+        .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2em; }
+        .product { background: white; padding: 1.5em; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); text-align: center; }
+        .price { font-size: 1.5em; color: #4CAF50; font-weight: bold; }
+        button { background: #4CAF50; color: white; border: none; padding: 1em 2em; border-radius: 5px; cursor: pointer; font-size: 1.1em; }
+        button:hover { background: #45a049; }
+        footer { background: #333; color: white; text-align: center; padding: 1em; }
+        @media (max-width: 768px) { .products { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🐕 Premium Dog Food</h1>
+        <p>Nutritious, natural meals your furry friend will love!</p>
+    </header>
+    
+    <section class="hero">
+        <h2>Why Choose Our Dog Food?</h2>
+        <ul style="max-width: 600px; margin: 0 auto; font-size: 1.2em;">
+            <li>100% natural ingredients, no fillers</li>
+            <li>Vet-approved formulas for all breeds & ages</li>
+            <li>Boosts energy, coat shine, and digestion</li>
+            <li>Free delivery on orders over HK$300</li>
+        </ul>
+        <br>
+        <button onclick="orderNow()">Shop Now</button>
+    </section>
+    
+    <section class="products">
+        <div class="product">
+            <h3>Adult Chicken Formula</h3>
+            <img src="https://via.placeholder.com/300x200/4CAF50/white?text=Chicken+Formula" alt="Chicken Dog Food" style="width:100%; border-radius:5px;">
+            <p>High-protein chicken for active dogs. 20kg bag.</p>
+            <div class="price">HK$298</div>
+            <button onclick="buy('Chicken')">Add to Cart</button>
+        </div>
+        <div class="product">
+            <h3>Puppy Salmon Blend</h3>
+            <img src="https://via.placeholder.com/300x200/2196F3/white?text=Salmon+Blend" alt="Salmon Dog Food" style="width:100%; border-radius:5px;">
+            <p>Omega-rich salmon for growing pups. 10kg bag.</p>
+            <div class="price">HK$198</div>
+            <button onclick="buy('Salmon')">Add to Cart</button>
+        </div>
+        <div class="product">
+            <h3>Senior Lamb & Rice</h3>
+            <img src="https://via.placeholder.com/300x200/FF9800/white?text=Lamb+%26+Rice" alt="Lamb Dog Food" style="width:100%; border-radius:5px;">
+            <p>Gentle formula for older dogs. 15kg bag.</p>
+            <div class="price">HK$248</div>
+            <button onclick="buy('Lamb')">Add to Cart</button>
+        </div>
+    </section>
+    
+    <footer>
+        <p>&copy; 2026 Premium Dog Food. HK-based delivery. Questions? Email: sales@dogfood.hk</p>
+    </footer>
+
+    <script>
+        function buy(product) {
+            alert(`Added ${product} to cart! Redirecting to checkout... (Demo)`);
+        }
+        function orderNow() {
+            alert('Scrolling to products...');
+            document.querySelector('.products').scrollIntoView({behavior: 'smooth'});
+        }
+    </script>
+</body>
+</html>
